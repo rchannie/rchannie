@@ -1,4 +1,4 @@
-<h3>Halo, aku Radit.</h3>
+<h3>Halo, aku Raditya.</h3>
 
 <p>Computer Science Education student at Universitas Pendidikan Indonesia. Most of what I build is meant to be used in a classroom: games that teach programming, tools that help teachers keep track of students, and the backends that keep them running. When I am not building, I am usually on the other side of a lab session as a teaching assistant.</p>
 
